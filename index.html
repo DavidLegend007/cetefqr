@@ -65,9 +65,9 @@
     .lead { max-width: 30rem; font-size: clamp(.9rem, 1.4vw, 1.02rem); color: #e6f2ea; }
 
     .qr-card { position: relative; background: #fff; color: var(--ink); border-radius: 26px; padding: clamp(18px, 3vh, 28px); width: min(100%, 300px); box-shadow: 6px 6px 0 var(--yellow); }
-    .qr-card svg { display: block; width: 100%; height: auto; }
+    .qr-card img { display: block; width: 100%; height: auto; }
     .qr-card p { margin-top: 10px; font-size: .82rem; font-weight: 600; }
-    .qr-card .url { display: inline-block; margin-top: 6px; padding: 4px 14px; border-radius: 999px; background: var(--yellow); font-weight: 800; font-size: .95rem; text-decoration: none; }
+    .qr-card .url { display: inline-block; margin-top: 6px; padding: 4px 10px; border-radius: 999px; background: var(--yellow); font-weight: 800; font-size: .66rem; text-decoration: none; white-space: nowrap; }
 
     /* Colonne de droite : les deux choix */
     .choices { display: grid; gap: clamp(12px, 2vh, 20px); }
@@ -100,7 +100,7 @@
     @media (min-width: 900px) and (max-height: 880px) {
       .page { padding-top: 12px; padding-bottom: 12px; gap: 12px 48px; }
       .badge { width: 230px; } .lead { display: none; } .chips { display: none; } .intro { gap: 12px; }
-      .qr-card { width: 260px; padding: 16px; } .choices { gap: 14px; }
+      .qr-card { width: 260px; padding: 16px; } .qr-card .url { font-size: .6rem; } .choices { gap: 14px; }
       .choice { padding: 16px 24px; } .choice ul { margin-top: 10px; gap: 6px 16px; } .choice li { font-size: .78rem; } .choice > p { font-size: .86rem; }
       .btn { min-height: 46px; margin-top: 12px; } footer { padding: 6px 18px; } footer .logos img { height: 40px; }
     }
@@ -108,7 +108,7 @@
     @media (min-width: 900px) and (max-height: 745px) {
       .page { padding-top: 10px; padding-bottom: 10px; gap: 10px 40px; }
       .badge { width: 170px; } .badge::before { inset: -5px; } h1 { font-size: 1.45rem; } .intro { gap: 8px; }
-      .qr-card { width: 200px; padding: 12px; border-radius: 20px; } .qr-card p { font-size: .72rem; margin-top: 6px; } .qr-card .url { font-size: .82rem; padding: 2px 12px; }
+      .qr-card { width: 200px; padding: 12px; border-radius: 20px; } .qr-card p { font-size: .72rem; margin-top: 6px; } .qr-card .url { font-size: .52rem; padding: 2px 8px; }
       .choice { padding: 12px 20px; border-radius: 20px; } .choices { gap: 10px; } .choice h2 { font-size: 1.1rem; } .choice > p { font-size: .8rem; margin-top: 4px; }
       .choice .kicker { margin-bottom: 4px; padding: 1px 10px; } .choice ul { margin-top: 8px; gap: 4px 14px; } .choice li { font-size: .72rem; }
       .btn { min-height: 40px; padding: 8px 18px; margin-top: 10px; font-size: .92rem; border-radius: 12px; }
@@ -135,11 +135,11 @@
         </div>
       </div>
       <h1 id="titre">Toute la foire dans votre poche.</h1>
-      <p class="lead">Scannez le code avec l'appareil photo de votre téléphone pour ouvrir l'annuaire officiel de la foire.</p>
+      <p class="lead">Scannez le code avec l'appareil photo de votre téléphone pour ouvrir cette page : l'annuaire officiel et le plan de la foire.</p>
       <div class="qr-card">
-        <svg role="img" aria-label="QR code vers https://annuaire.cetef.tg" shape-rendering="crispEdges" viewBox="0 0 25 25" class="segno"><path class="qrline" stroke="#1b1f23" d="M0 0.5h7m2 0h1m1 0h1m1 0h2m3 0h7m-25 1h1m5 0h1m1 0h2m2 0h2m4 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m3 0h1m7 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m2 0h4m1 0h1m1 0h1m1 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-17 1h2m1 0h1m2 0h1m1 0h1m-17 1h1m5 0h1m1 0h8m1 0h2m2 0h3m-24 1h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m3 0h1m3 0h5m-23 1h1m2 0h1m1 0h2m2 0h1m3 0h2m1 0h1m1 0h1m1 0h1m1 0h2m-22 1h1m1 0h1m6 0h1m2 0h1m5 0h1m2 0h1m-25 1h3m1 0h3m3 0h1m1 0h1m2 0h1m2 0h2m4 0h1m-25 1h2m2 0h1m2 0h1m1 0h2m1 0h1m2 0h2m2 0h1m3 0h1m-24 1h1m2 0h1m1 0h2m1 0h2m4 0h4m1 0h3m1 0h2m-25 1h1m1 0h1m1 0h1m2 0h3m1 0h1m4 0h1m2 0h1m1 0h2m1 0h1m-25 1h1m2 0h4m1 0h1m1 0h5m1 0h5m1 0h1m-15 1h2m1 0h2m3 0h1m3 0h1m-21 1h7m3 0h2m4 0h1m1 0h1m1 0h1m3 0h1m-25 1h1m5 0h1m2 0h3m3 0h2m3 0h1m-21 1h1m1 0h3m1 0h1m3 0h1m1 0h2m1 0h6m1 0h1m-23 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h6m4 0h2m-25 1h1m1 0h3m1 0h1m2 0h2m1 0h4m1 0h1m3 0h2m1 0h1m-25 1h1m5 0h1m2 0h1m6 0h5m3 0h1m-25 1h7m1 0h1m1 0h2m4 0h1m1 0h1m2 0h1m2 0h1"/></svg>
-        <p>Scannez pour ouvrir l'annuaire</p>
-        <a class="url" href="https://annuaire.cetef.tg">annuaire.cetef.tg</a>
+        <img src="assets/qr-page.png" width="900" height="900" alt="QR code vers https://davidlegend007.github.io/cetefqr/">
+        <p>Scannez pour ouvrir cette page sur votre téléphone</p>
+        <a class="url" href="https://davidlegend007.github.io/cetefqr/">davidlegend007.github.io/cetefqr</a>
       </div>
     </section>
 

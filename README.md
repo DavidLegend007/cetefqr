@@ -2,7 +2,7 @@
 
 Page unique, en paysage, qui présente :
 
-- le **QR code** de l'annuaire officiel de la foire, https://annuaire.cetef.tg ;
+- le **QR code** de cette page, https://davidlegend007.github.io/cetefqr/ : on le scanne pour l'ouvrir sur son téléphone ;
 - deux boutons : **Ouvrir l'annuaire** (https://annuaire.cetef.tg) et **Ouvrir CETEF Map**, le plan interactif de la foire (https://plan.cetef.tg).
 
 C'est un site statique : `index.html` et le dossier `assets/` (polices Poppins, logos, badge de la foire).
@@ -16,11 +16,4 @@ branche `main`, dossier `/ (root)`. L'adresse est ensuite `https://<compte>.gith
 ## Modifier
 
 - Textes et boutons : directement dans `index.html`.
-- Le QR code est un dessin vectoriel (SVG) écrit dans `index.html`. Pour changer l'adresse qu'il contient :
-
-  ```bash
-  pip install segno
-  python -c "import segno; print(segno.make('https://annuaire.cetef.tg/', error='m').svg_inline(border=0, scale=1, dark='#1b1f23', light=None, omitsize=True))"
-  ```
-
-  puis remplacer l'ancien `<svg ...>` du bloc `.qr-card` par le résultat, et vérifier le code avec un téléphone.
+- Le QR code est l'image `assets/qr-page.png` : il mène à `https://davidlegend007.github.io/cetefqr/` (cette page). Pour le changer, remplacer l'image par un autre code (900 × 900 px) et vérifier avec un téléphone.
