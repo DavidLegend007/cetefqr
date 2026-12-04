@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Foire Internationale de Lomé · Annuaire et plan de la foire</title>
-  <meta name="description" content="Scannez le QR code pour ouvrir l'annuaire officiel de la 21ᵉ Foire Internationale de Lomé, ou ouvrez CETEF Map, le plan interactif de la foire.">
+  <meta name="description" content="Ouvrez l'annuaire officiel de la 21ᵉ Foire Internationale de Lomé, ou ouvrez CETEF Map, le plan interactif de la foire.">
   <meta name="theme-color" content="#075c30">
   <meta property="og:title" content="Foire Internationale de Lomé · Annuaire et plan de la foire">
   <meta property="og:description" content="L'annuaire officiel et le plan interactif de la 21ᵉ Foire Internationale de Lomé, sur votre téléphone.">
@@ -64,10 +64,6 @@
     h1 { font-size: clamp(1.6rem, 3.6vw, 2.5rem); font-weight: 800; line-height: 1.08; letter-spacing: -.01em; }
     .lead { max-width: 30rem; font-size: clamp(.9rem, 1.4vw, 1.02rem); color: #e6f2ea; }
 
-    .qr-card { position: relative; background: #fff; color: var(--ink); border-radius: 26px; padding: clamp(18px, 3vh, 28px); width: min(100%, 300px); box-shadow: 6px 6px 0 var(--yellow); }
-    .qr-card img { display: block; width: 100%; height: auto; }
-    .qr-card p { margin-top: 10px; font-size: .82rem; font-weight: 600; }
-    .qr-card .url { display: inline-block; margin-top: 6px; padding: 4px 10px; border-radius: 999px; background: var(--yellow); font-weight: 800; font-size: .66rem; text-decoration: none; white-space: nowrap; }
 
     /* Colonne de droite : les deux choix */
     .choices { display: grid; gap: clamp(12px, 2vh, 20px); }
@@ -100,7 +96,7 @@
     @media (min-width: 900px) and (max-height: 880px) {
       .page { padding-top: 12px; padding-bottom: 12px; gap: 12px 48px; }
       .badge { width: 230px; } .lead { display: none; } .chips { display: none; } .intro { gap: 12px; }
-      .qr-card { width: 260px; padding: 16px; } .qr-card .url { font-size: .6rem; } .choices { gap: 14px; }
+      .choices { gap: 14px; }
       .choice { padding: 16px 24px; } .choice ul { margin-top: 10px; gap: 6px 16px; } .choice li { font-size: .78rem; } .choice > p { font-size: .86rem; }
       .btn { min-height: 46px; margin-top: 12px; } footer { padding: 6px 18px; } footer .logos img { height: 40px; }
     }
@@ -108,7 +104,7 @@
     @media (min-width: 900px) and (max-height: 745px) {
       .page { padding-top: 10px; padding-bottom: 10px; gap: 10px 40px; }
       .badge { width: 170px; } .badge::before { inset: -5px; } h1 { font-size: 1.45rem; } .intro { gap: 8px; }
-      .qr-card { width: 200px; padding: 12px; border-radius: 20px; } .qr-card p { font-size: .72rem; margin-top: 6px; } .qr-card .url { font-size: .52rem; padding: 2px 8px; }
+
       .choice { padding: 12px 20px; border-radius: 20px; } .choices { gap: 10px; } .choice h2 { font-size: 1.1rem; } .choice > p { font-size: .8rem; margin-top: 4px; }
       .choice .kicker { margin-bottom: 4px; padding: 1px 10px; } .choice ul { margin-top: 8px; gap: 4px 14px; } .choice li { font-size: .72rem; }
       .btn { min-height: 40px; padding: 8px 18px; margin-top: 10px; font-size: .92rem; border-radius: 12px; }
@@ -135,18 +131,24 @@
         </div>
       </div>
       <h1 id="titre">Toute la foire dans votre poche.</h1>
-      <p class="lead">Scannez le code avec l'appareil photo de votre téléphone pour ouvrir cette page : l'annuaire officiel et le plan de la foire.</p>
-      <div class="qr-card">
-        <img src="assets/qr-page.png" width="900" height="900" alt="QR code vers https://davidlegend007.github.io/cetefqr/">
-        <p>Scannez pour ouvrir cette page sur votre téléphone</p>
-        <a class="url" href="https://davidlegend007.github.io/cetefqr/">davidlegend007.github.io/cetefqr</a>
-      </div>
+      <p class="lead">L'annuaire officiel et le plan interactif de la 21ᵉ Foire Internationale de Lomé, à ouvrir sur votre téléphone.</p>
     </section>
 
     <section class="choices" aria-label="Choisir où aller">
       <article class="choice">
         <h2>L'annuaire de la foire</h2>
-        <p>Les entreprises, le programme jour par jour, les awards, Togo Mall et Togo Expo : tout est sur l'annuaire numérique officiel.</p>
+        <p>L'annuaire numérique officiel de la foire : toutes les entreprises présentes, leurs produits et leurs coordonnées, à consulter sans créer de compte.</p>
+        <ul>
+          <li><b>Chercher</b> une entreprise par son nom, son secteur ou son pavillon</li>
+          <li><b>Découvrir</b> sa fiche : présentation, photos, produits et numéro de stand</li>
+          <li><b>Contacter</b> directement par téléphone ou WhatsApp</li>
+          <li><b>Suivre le programme</b> de la foire, jour par jour</li>
+          <li><b>Découvrir</b> les awards, Togo Mall et Togo Expo</li>
+          <li><b>Scanner</b> le code d'un stand pour ouvrir sa fiche</li>
+        </ul>
+        <div class="chips" aria-label="Dans l'annuaire">
+          <span>Entreprises</span><span>Secteurs</span><span>Pavillons</span><span>Produits</span><span>Programme</span><span>Awards</span><span>Togo Mall</span><span>Togo Expo</span>
+        </div>
         <a class="btn btn-primary" href="https://annuaire.cetef.tg">
           Ouvrir l'annuaire
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
